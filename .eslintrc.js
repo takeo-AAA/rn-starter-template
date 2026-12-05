@@ -14,8 +14,8 @@ module.exports = {
       {
         zones: [
           {
-            target: './src/features/*/screens',
-            from: './src/features/*/repositories',
+            target: './src/features/*/screens/**',
+            from: './src/features/*/repositories/**',
             message:
               'Screens must not import repositories directly. Use hooks instead.',
           },
